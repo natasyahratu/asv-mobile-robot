@@ -1,6 +1,0 @@
-[console_scripts]
-asv_mission_controller = asv_mission_controller:main
-asv_monitor_gui = asv_monitor_gui:main
-asv_motion_test = asv_motion_test:main
-asv_rviz_publisher = asv_rviz_publisher:main
-asv_vision = asv_vision:main
