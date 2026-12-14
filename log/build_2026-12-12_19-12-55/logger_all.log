@@ -1,0 +1,318 @@
+[0.172s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.172s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7b3dd9b9fec0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b3dd9cf4230>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b3dd9cf4230>>, mixin_verb=('build',))
+[0.252s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.252s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.252s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.252s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.253s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['ignore', 'ignore_ament_install']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'ignore'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'ignore_ament_install'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['colcon_pkg']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'colcon_pkg'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['colcon_meta']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'colcon_meta'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['ros']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'ros'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['cmake', 'python']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'cmake'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'python'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['python_setup_py']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'python_setup_py'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extensions ['ignore', 'ignore_ament_install']
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extension 'ignore'
+[0.295s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extension 'ignore_ament_install'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extensions ['colcon_pkg']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extension 'colcon_pkg'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extensions ['colcon_meta']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extension 'colcon_meta'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extensions ['ros']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extension 'ros'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extensions ['cmake', 'python']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extension 'cmake'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extension 'python'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extensions ['python_setup_py']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(images/rviz) by extension 'python_setup_py'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extensions ['ignore', 'ignore_ament_install']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extension 'ignore'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extension 'ignore_ament_install'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extensions ['colcon_pkg']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extension 'colcon_pkg'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extensions ['colcon_meta']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extension 'colcon_meta'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extensions ['ros']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extension 'ros'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extensions ['cmake', 'python']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extension 'cmake'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extension 'python'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extensions ['python_setup_py']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(materi-pembelajaran) by extension 'python_setup_py'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extensions ['ignore', 'ignore_ament_install']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extension 'ignore'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extension 'ignore_ament_install'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extensions ['colcon_pkg']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extension 'colcon_pkg'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extensions ['colcon_meta']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extension 'colcon_meta'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extensions ['ros']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extension 'ros'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extensions ['cmake', 'python']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extension 'cmake'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extension 'python'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extensions ['python_setup_py']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(reinforcement-learning) by extension 'python_setup_py'
+[0.578s] DEBUG:colcon.colcon_core.package_identification:Package 'reinforcement-learning' with type 'python' and name 'asv-reinforcement-learning'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['ignore', 'ignore_ament_install']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'ignore'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'ignore_ament_install'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['colcon_pkg']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'colcon_pkg'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['colcon_meta']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'colcon_meta'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['ros']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'ros'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['cmake', 'python']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'cmake'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'python'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['python_setup_py']
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'python_setup_py'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['ignore', 'ignore_ament_install']
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'ignore'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'ignore_ament_install'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['colcon_pkg']
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'colcon_pkg'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['colcon_meta']
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'colcon_meta'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['ros']
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'ros'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['cmake', 'python']
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'cmake'
+[0.580s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'python'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['python_setup_py']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'python_setup_py'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/my_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/my_robot) by extension 'ignore'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/my_robot) by extension 'ignore_ament_install'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/my_robot) by extensions ['colcon_pkg']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/my_robot) by extension 'colcon_pkg'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/my_robot) by extensions ['colcon_meta']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/my_robot) by extension 'colcon_meta'
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/my_robot) by extensions ['ros']
+[0.581s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/my_robot) by extension 'ros'
+[0.590s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_ws/src/my_robot' with type 'ros.ament_python' and name 'my_robot'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ignore'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ignore_ament_install'
+[0.590s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['colcon_pkg']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'colcon_pkg'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['colcon_meta']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'colcon_meta'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['ros']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ros'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['cmake', 'python']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'cmake'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'python'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['python_setup_py']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'python_setup_py'
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extensions ['ignore', 'ignore_ament_install']
+[0.591s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extension 'ignore'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extension 'ignore_ament_install'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extensions ['colcon_pkg']
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extension 'colcon_pkg'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extensions ['colcon_meta']
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extension 'colcon_meta'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extensions ['ros']
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extension 'ros'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extensions ['cmake', 'python']
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extension 'cmake'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extension 'python'
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extensions ['python_setup_py']
+[0.592s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab) by extension 'python_setup_py'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extensions ['ignore', 'ignore_ament_install']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extension 'ignore'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extension 'ignore_ament_install'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extensions ['colcon_pkg']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extension 'colcon_pkg'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extensions ['colcon_meta']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extension 'colcon_meta'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extensions ['ros']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extension 'ros'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extensions ['cmake', 'python']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extension 'cmake'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extension 'python'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extensions ['python_setup_py']
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning) by extension 'python_setup_py'
+[0.593s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extensions ['ignore', 'ignore_ament_install']
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extension 'ignore'
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extension 'ignore_ament_install'
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extensions ['colcon_pkg']
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extension 'colcon_pkg'
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extensions ['colcon_meta']
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extension 'colcon_meta'
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extensions ['ros']
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extension 'ros'
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extensions ['cmake', 'python']
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extension 'cmake'
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extension 'python'
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extensions ['python_setup_py']
+[0.594s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/a) by extension 'python_setup_py'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extensions ['ignore', 'ignore_ament_install']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extension 'ignore'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extension 'ignore_ament_install'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extensions ['colcon_pkg']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extension 'colcon_pkg'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extensions ['colcon_meta']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extension 'colcon_meta'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extensions ['ros']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extension 'ros'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extensions ['cmake', 'python']
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extension 'cmake'
+[0.595s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extension 'python'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extensions ['python_setup_py']
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(sim_lab/tuning/b) by extension 'python_setup_py'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['ignore', 'ignore_ament_install']
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'ignore'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'ignore_ament_install'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['colcon_pkg']
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'colcon_pkg'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['colcon_meta']
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'colcon_meta'
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['ros']
+[0.596s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'ros'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['cmake', 'python']
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'cmake'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'python'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extensions ['python_setup_py']
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(worlds) by extension 'python_setup_py'
+[0.597s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.597s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.597s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.597s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.597s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.628s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.628s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.632s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install
+[0.632s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/tasyaratu/SimPatrol/install
+[0.635s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 496 installed packages in /opt/ros/jazzy
+[0.637s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'asv-reinforcement-learning' build argument 'cmake_args' from command line to 'None'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'asv-reinforcement-learning' build argument 'cmake_target' from command line to 'None'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'asv-reinforcement-learning' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'asv-reinforcement-learning' build argument 'cmake_clean_cache' from command line to 'False'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'asv-reinforcement-learning' build argument 'cmake_clean_first' from command line to 'False'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'asv-reinforcement-learning' build argument 'cmake_force_configure' from command line to 'False'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'asv-reinforcement-learning' build argument 'ament_cmake_args' from command line to 'None'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'asv-reinforcement-learning' build argument 'catkin_cmake_args' from command line to 'None'
+[0.770s] Level 5:colcon.colcon_core.verb:set package 'asv-reinforcement-learning' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.770s] DEBUG:colcon.colcon_core.verb:Building package 'asv-reinforcement-learning' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning', 'merge_install': False, 'path': '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/reinforcement-learning', 'symlink_install': False, 'test_result_base': None}
+[0.771s] Level 5:colcon.colcon_core.verb:set package 'my_robot' build argument 'cmake_args' from command line to 'None'
+[0.771s] Level 5:colcon.colcon_core.verb:set package 'my_robot' build argument 'cmake_target' from command line to 'None'
+[0.771s] Level 5:colcon.colcon_core.verb:set package 'my_robot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.771s] Level 5:colcon.colcon_core.verb:set package 'my_robot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.771s] Level 5:colcon.colcon_core.verb:set package 'my_robot' build argument 'cmake_clean_first' from command line to 'False'
+[0.771s] Level 5:colcon.colcon_core.verb:set package 'my_robot' build argument 'cmake_force_configure' from command line to 'False'
+[0.771s] Level 5:colcon.colcon_core.verb:set package 'my_robot' build argument 'ament_cmake_args' from command line to 'None'
+[0.771s] Level 5:colcon.colcon_core.verb:set package 'my_robot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.771s] Level 5:colcon.colcon_core.verb:set package 'my_robot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.771s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot', 'merge_install': False, 'path': '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/ros2_ws/src/my_robot', 'symlink_install': False, 'test_result_base': None}
+[0.771s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.772s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.772s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/reinforcement-learning'
+[0.776s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.776s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.776s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.782s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/ros2_ws/src/my_robot' with build type 'ament_python'
+[0.782s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot', 'ament_prefix_path')
+[0.782s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/hook/ament_prefix_path.ps1'
+[0.783s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/hook/ament_prefix_path.dsv'
+[0.783s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/hook/ament_prefix_path.sh'
+[0.784s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.784s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.336s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/ros2_ws/src/my_robot'
+[1.336s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.336s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.924s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: install_data, install_egg_info, egg_info, clean, build_ext, install_headers, init_catalog, bdist_egg, bdist_wheel, saveopts, dist_info, bdist_rpm, symlink_data, build_scripts, install, alias, sdist, bdist_dumb, update_catalog, bdist, easy_install, test, install_lib, editable_wheel, extract_messages, rotate, check, build_clib, compile_catalog, upload_docs, upload, develop, install_scripts, register, build_py, build, setopt
+[1.927s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/reinforcement-learning': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/asv-reinforcement-learning build --build-base /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build install --record /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/install.log --single-version-externally-managed
+[2.094s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: install_data, install_egg_info, egg_info, clean, build_ext, install_headers, init_catalog, bdist_egg, bdist_wheel, saveopts, dist_info, bdist_rpm, symlink_data, build_scripts, install, alias, sdist, bdist_dumb, update_catalog, bdist, easy_install, test, install_lib, editable_wheel, extract_messages, rotate, check, build_clib, compile_catalog, upload_docs, upload, develop, install_scripts, register, build_py, build, setopt
+[2.097s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/ros2_ws/src/my_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_robot build --build-base /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build install --record /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/install.log --install-scripts $base/lib/my_robot --single-version-externally-managed install_data
+[2.604s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/reinforcement-learning' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/asv-reinforcement-learning build --build-base /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build install --record /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/install.log --single-version-externally-managed
+[2.607s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning' for CMake module files
+[2.608s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning' for CMake config files
+[2.608s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib'
+[2.608s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/bin'
+[2.608s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/pkgconfig/asv-reinforcement-learning.pc'
+[2.609s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages'
+[2.609s] Level 1:colcon.colcon_core.shell:create_environment_hook('asv-reinforcement-learning', 'pythonpath')
+[2.609s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/share/asv-reinforcement-learning/hook/pythonpath.ps1'
+[2.610s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/share/asv-reinforcement-learning/hook/pythonpath.dsv'
+[2.610s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/share/asv-reinforcement-learning/hook/pythonpath.sh'
+[2.611s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/bin'
+[2.611s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(asv-reinforcement-learning)
+[2.611s] INFO:colcon.colcon_core.shell:Creating package script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/share/asv-reinforcement-learning/package.ps1'
+[2.612s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/share/asv-reinforcement-learning/package.dsv'
+[2.613s] INFO:colcon.colcon_core.shell:Creating package script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/share/asv-reinforcement-learning/package.sh'
+[2.614s] INFO:colcon.colcon_core.shell:Creating package script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/share/asv-reinforcement-learning/package.bash'
+[2.614s] INFO:colcon.colcon_core.shell:Creating package script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/share/asv-reinforcement-learning/package.zsh'
+[2.615s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/share/colcon-core/packages/asv-reinforcement-learning)
+[2.792s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot' for CMake module files
+[2.793s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/ros2_ws/src/my_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_robot build --build-base /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build install --record /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/install.log --install-scripts $base/lib/my_robot --single-version-externally-managed install_data
+[2.793s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot' for CMake config files
+[2.794s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib'
+[2.794s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/bin'
+[2.794s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/pkgconfig/my_robot.pc'
+[2.794s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages'
+[2.794s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot', 'pythonpath')
+[2.795s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/hook/pythonpath.ps1'
+[2.795s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/hook/pythonpath.dsv'
+[2.795s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/hook/pythonpath.sh'
+[2.796s] Level 1:colcon.colcon_core.environment:checking '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/bin'
+[2.796s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot)
+[2.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/package.ps1'
+[2.797s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/package.dsv'
+[2.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/package.sh'
+[2.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/package.bash'
+[2.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/package.zsh'
+[2.799s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/colcon-core/packages/my_robot)
+[2.799s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.799s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.799s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.800s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.809s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.809s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.809s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.834s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.835s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/local_setup.ps1'
+[2.836s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/_local_setup_util_ps1.py'
+[2.838s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/setup.ps1'
+[2.840s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/local_setup.sh'
+[2.842s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/_local_setup_util_sh.py'
+[2.842s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/setup.sh'
+[2.844s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/local_setup.bash'
+[2.845s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/setup.bash'
+[2.846s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/local_setup.zsh'
+[2.847s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/setup.zsh'

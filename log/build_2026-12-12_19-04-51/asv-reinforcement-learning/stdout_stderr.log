@@ -1,0 +1,39 @@
+running egg_info
+creating ../build/asv-reinforcement-learning/asv_reinforcement_learning.egg-info
+writing ../build/asv-reinforcement-learning/asv_reinforcement_learning.egg-info/PKG-INFO
+writing dependency_links to ../build/asv-reinforcement-learning/asv_reinforcement_learning.egg-info/dependency_links.txt
+writing requirements to ../build/asv-reinforcement-learning/asv_reinforcement_learning.egg-info/requires.txt
+writing top-level names to ../build/asv-reinforcement-learning/asv_reinforcement_learning.egg-info/top_level.txt
+writing manifest file '../build/asv-reinforcement-learning/asv_reinforcement_learning.egg-info/SOURCES.txt'
+reading manifest file '../build/asv-reinforcement-learning/asv_reinforcement_learning.egg-info/SOURCES.txt'
+writing manifest file '../build/asv-reinforcement-learning/asv_reinforcement_learning.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build
+creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib
+copying asv_rl_core.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib
+creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl
+copying asv_rl/train_ppo.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl
+copying asv_rl/evaluate_ppo.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl
+copying asv_rl/asv_ros_backend.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl
+copying asv_rl/__init__.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl
+copying asv_rl/gym_env.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl
+running install
+running install_lib
+copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl_core.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages
+creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl
+copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl/train_ppo.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl
+copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl/evaluate_ppo.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl
+copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl/asv_ros_backend.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl
+copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl/__init__.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl
+copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/build/lib/asv_rl/gym_env.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl
+byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl_core.py to asv_rl_core.cpython-312.pyc
+byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl/train_ppo.py to train_ppo.cpython-312.pyc
+byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl/evaluate_ppo.py to evaluate_ppo.cpython-312.pyc
+byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl/asv_ros_backend.py to asv_ros_backend.cpython-312.pyc
+byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_rl/gym_env.py to gym_env.cpython-312.pyc
+running install_egg_info
+Copying ../build/asv-reinforcement-learning/asv_reinforcement_learning.egg-info to /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/asv-reinforcement-learning/lib/python3.12/site-packages/asv_reinforcement_learning-0.1.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/asv-reinforcement-learning/install.log'

@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: my-robot
+Version: 0.1.0
+Summary: ASV mobile robot model and Gazebo Harmonic launch files.
+Maintainer: ekonawa
+Maintainer-email: ekonawa@example.com
+License: Apache-2.0

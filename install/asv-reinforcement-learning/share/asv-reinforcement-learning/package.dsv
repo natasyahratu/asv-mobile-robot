@@ -1,0 +1,3 @@
+source;share/asv-reinforcement-learning/hook/pythonpath.ps1
+source;share/asv-reinforcement-learning/hook/pythonpath.dsv
+source;share/asv-reinforcement-learning/hook/pythonpath.sh

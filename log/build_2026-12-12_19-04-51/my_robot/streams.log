@@ -1,0 +1,85 @@
+[1.385s] Invoking command in '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/ros2_ws/src/my_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_robot build --build-base /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build install --record /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/install.log --install-scripts $base/lib/my_robot --single-version-externally-managed install_data
+[1.757s] running egg_info
+[1.757s] creating ../../../build/my_robot/my_robot.egg-info
+[1.782s] writing ../../../build/my_robot/my_robot.egg-info/PKG-INFO
+[1.782s] writing dependency_links to ../../../build/my_robot/my_robot.egg-info/dependency_links.txt
+[1.783s] writing entry points to ../../../build/my_robot/my_robot.egg-info/entry_points.txt
+[1.783s] writing requirements to ../../../build/my_robot/my_robot.egg-info/requires.txt
+[1.783s] writing top-level names to ../../../build/my_robot/my_robot.egg-info/top_level.txt
+[1.783s] writing manifest file '../../../build/my_robot/my_robot.egg-info/SOURCES.txt'
+[1.836s] reading manifest file '../../../build/my_robot/my_robot.egg-info/SOURCES.txt'
+[1.837s] writing manifest file '../../../build/my_robot/my_robot.egg-info/SOURCES.txt'
+[1.837s] running build
+[1.837s] running build_py
+[1.838s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build
+[1.838s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.838s] copying asv_gate_checkpoint.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.838s] copying asv_mission_controller.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.838s] copying asv_mission_plan.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.839s] copying asv_monitor_gui.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.839s] copying asv_motion_test.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.839s] copying asv_pair_follower.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.839s] copying asv_rviz_publisher.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.839s] copying asv_course_markers.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.840s] copying asv_dead_reckoning.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.840s] copying asv_rviz_config.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.840s] copying asv_field_layout.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.840s] copying asv_vision.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib
+[1.840s] running install
+[1.848s] running install_lib
+[1.873s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_vision.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.873s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_gate_checkpoint.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.874s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_course_markers.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.874s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_dead_reckoning.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.874s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_rviz_config.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.874s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_pair_follower.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.874s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_field_layout.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.874s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_mission_plan.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.874s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_rviz_publisher.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.874s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_motion_test.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.874s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_mission_controller.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.875s] copying /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build/lib/asv_monitor_gui.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages
+[1.875s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_vision.py to asv_vision.cpython-312.pyc
+[1.881s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_gate_checkpoint.py to asv_gate_checkpoint.cpython-312.pyc
+[1.884s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_course_markers.py to asv_course_markers.cpython-312.pyc
+[1.886s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_dead_reckoning.py to asv_dead_reckoning.cpython-312.pyc
+[1.886s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_rviz_config.py to asv_rviz_config.cpython-312.pyc
+[1.887s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_pair_follower.py to asv_pair_follower.cpython-312.pyc
+[1.889s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_field_layout.py to asv_field_layout.cpython-312.pyc
+[1.890s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_mission_plan.py to asv_mission_plan.cpython-312.pyc
+[1.892s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_rviz_publisher.py to asv_rviz_publisher.cpython-312.pyc
+[1.894s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_motion_test.py to asv_motion_test.cpython-312.pyc
+[1.895s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_mission_controller.py to asv_mission_controller.cpython-312.pyc
+[1.905s] byte-compiling /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/asv_monitor_gui.py to asv_monitor_gui.cpython-312.pyc
+[1.911s] running install_data
+[1.911s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/ament_index
+[1.911s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/ament_index/resource_index
+[1.911s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/ament_index/resource_index/packages
+[1.911s] copying resource/my_robot -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/ament_index/resource_index/packages
+[1.911s] copying package.xml -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot
+[1.911s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/description
+[1.912s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/description/meshes
+[1.912s] copying description/meshes/Roda.stl -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/description/meshes
+[1.914s] copying description/meshes/body.dae -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/description/meshes
+[1.955s] copying description/meshes/freewheel.dae -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/description/meshes
+[1.955s] copying description/meshes/roda1.dae -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/description/meshes
+[1.956s] copying description/meshes/ROBOT.stl -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/description/meshes
+[2.012s] copying description/meshes/roda2.dae -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/description/meshes
+[2.013s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/description/urdf
+[2.013s] copying description/urdf/robot.urdf -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/description/urdf
+[2.013s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/launch
+[2.013s] copying launch/asv_gazebo.launch.py -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/launch
+[2.014s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/worlds
+[2.014s] copying worlds/asv_field.world -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/worlds
+[2.014s] creating /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/rviz
+[2.014s] copying rviz/asv.rviz -> /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/share/my_robot/rviz
+[2.014s] running install_egg_info
+[2.051s] Copying ../../../build/my_robot/my_robot.egg-info to /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages/my_robot-0.1.0-py3.12.egg-info
+[2.052s] running install_scripts
+[2.249s] Installing asv_mission_controller script to /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/my_robot
+[2.249s] Installing asv_monitor_gui script to /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/my_robot
+[2.249s] Installing asv_motion_test script to /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/my_robot
+[2.250s] Installing asv_rviz_publisher script to /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/my_robot
+[2.250s] Installing asv_vision script to /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/my_robot
+[2.250s] writing list of installed files to '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/install.log'
+[2.285s] Invoked command in '/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/ros2_ws/src/my_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/install/my_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_robot build --build-base /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/build install --record /home/tasyaratu/Downloads/asv_mobile_robot-reinforcement-learning-conventional/build/my_robot/install.log --install-scripts $base/lib/my_robot --single-version-externally-managed install_data
